@@ -1,0 +1,494 @@
+/* LOGIN PAGE */
+QPushButton#refresh_btn,
+QPushButton#clear_btn,
+QPushButton#stats_btn {
+    background-color: #F29D1C;
+    color: #062D70;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 10px;
+    padding: 8px 16px;
+}
+
+QPushButton#refresh_btn:hover,
+QPushButton#clear_btn:hover,
+QPushButton#stats_btn:hover {
+    background-color: #E0881A;
+}
+
+
+QFrame#MBG {
+    border-image: url("ROSSES.png") 0 0 0 0 stretch stretch;
+}
+QFrame#login_box {
+    border: 3px solid #062D70;
+    border-radius: 40px;
+    background-color: #062D70;
+    padding: 10px;
+}
+
+QLabel#title_label {
+    color: #F29D1C;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+QLabel#subtitle_label {
+    color: #F29D1C;
+    font-size: 16px;
+    font-weight: medium;
+}
+
+QLabel#login_label {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+QLabel#sub_text {
+    color: white;
+    font-size: 8px;
+    font-weight: medium;
+}
+
+QLineEdit#input_field {
+    border: none;
+    border-radius: 12px;
+    padding: 4px 8px;
+    font-size: 8px;
+    background-color: #f8f4f0;
+    color: black;
+}
+
+QPushButton {
+    background-color: #F29D1C;
+    color: #062D70;
+    border-radius: 25px;
+    padding: 10px;
+    font-size: 16px;
+    font-weight:bold
+}
+
+QPushButton:hover {
+    background-color: #E0881A;
+}
+
+QPushButton#LoginbtnBR {
+    background-color: #F29D1C;
+    border-radius: 14px;
+    font-weight:bold
+    
+}
+
+QLabel#message_label {
+    font-size: 12px;
+    border-radius: 12px;
+    
+}
+
+
+
+
+/* dashboard  */
+/* BACKGROUND */
+QFrame#main_frame {
+    border-image: url("ROSSES2.png") 0 0 0 0 stretch stretch;
+}
+
+/* CARD */
+QFrame#card_box {
+    background-color: #062D70;
+    border-radius: 40px;
+    padding: 10px;
+    border: none;
+}
+
+/* TITLE AND SUBTITLE */
+QLabel#card_title {
+    color: #F29D1C;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+QLabel#card_subtitle {
+    color: #F29D1C;
+    font-size: 16px;
+}
+
+/* PROMPT */
+QLabel#card_prompt {
+    color: white;
+    font-size: 8px;
+    font-style: italic;
+    font-weight: bold;
+}
+QLabel#card_prompt font {
+    color: #FF6B6B; /* red asterisks */
+}
+
+/* SECTION HEADERS */
+QLabel#section_title {
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+
+/*db Label */
+QLabel#db_label{
+    color: #F29D1C;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+/*Camera Label */
+QLabel#cam_label{
+    color: #F29D1C;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+/* SECTION DESCRIPTIONS */
+QLabel#section_desc {
+    color: white;
+    font-size: 8px;
+    
+}
+
+
+/* NAVIGATION BUTTONS */
+QPushButton#nav_button {
+    background-color: #F29D1C;
+    color: #062D70;
+    font-size: 14px;
+    border-radius: 16px;
+    font-weight: bold;
+}
+
+QPushButton#nav_button:hover {
+    background-color: #E0881A;
+}
+
+/* ICONS */
+QLabel#db_icon, QLabel#cam_icon {
+    background: none;
+}
+
+/* BACK BUTTON */
+QPushButton#logout_btn {
+    background-image: url("LogoutBTN.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: none;
+}
+
+QPushButton#backbutton:hover {
+    box-shadow: 0 0 15px rgba(255, 165, 0, 0.7);
+    border-radius: 128px;
+}
+QPushButton#backbutton {
+    background-image: url("BackBTN.png");  
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;  
+    border: none;  
+}
+QPushButton#backbutton:hover {
+    box-shadow: 0 0 15px rgba(255, 165, 0, 0.7); 
+    border-radius: 128px; 
+}
+
+
+/* confirmbox */
+
+#confirm_box {
+    background-color: white;
+    border-radius: 15px;
+}
+
+#closeButton {
+    background-color: #FF6600;
+    border: none;
+    outline: none;         
+    border-radius: 5px;
+    background-image: url("X-button.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: 24px 24px; 
+    box-shadow: none;        
+}
+
+#closeButton:hover {
+    background-color: #E77F1B; 
+    box-shadow: 0 0 10px #E77F1B; 
+    border: none;            
+    outline: none;            
+}
+
+
+#existingButton {
+    background-color: #F28C2B;
+    color: #062D70;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+#existingButton:hover {
+    background-color: #E77F1B;
+}
+
+#newButton {
+    background-color: #1FDE6E;
+    color: #062D70;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+#newButton:hover {
+    background-color: #20B857;
+}
+
+
+/* CAM PAGE */
+
+QFrame#main_frame2 {
+    border-image: url("ROSSES3.png") 0 0 0 0 stretch stretch;
+}
+
+QFrame#cam_box {
+    border: 3px solid #062D70;
+    border-radius: 32px;
+    background-color: #062D70;
+    padding: 20px;
+}
+
+QFrame#camOUT_box {
+    background-color: white;
+    
+}
+
+QLabel#ROSSES_Label {
+    color: #F29D1C;
+    font-size: 32px;
+    font-weight: bold;
+}
+
+QLabel#ROSSES_SUBtext {
+    color: #F29D1C;
+    font-size: 24px;
+}
+
+QpushButton#start_button{
+    background-color: #F29D1C;
+    font-size: 8px;
+    border-radius: -160px;
+    font-weight: bold;
+    
+}
+
+QpushButton#stop_button{
+    background-color: #F29D1C;
+    font-size: 8px;
+    border-radius: 80px;
+    font-weight: bold;
+}
+
+QPushButton#backbutton2 {
+    background-image: url("BackBTN2.png");
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: none;
+}
+
+
+
+/* Database */
+
+QFrame#DB_BOX {
+    border: 3px solid #062D70;
+    border-radius: 24px;
+    background-color: #062D70;
+    padding: 8px;
+}
+
+QLabel#ROSSES_Label {
+    color: #F29D1C;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+QLabel#ROSSES_SUBlabel {
+    color: #F29D1C;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+/* Database Table - specific ID selector */
+QTableWidget#database_table{
+    background-color: #062D70;
+    color: white;
+    font-family: 'Segoe UI';
+    font-size: 8px;
+    border: none;
+    
+}
+
+/* General table widget styling */
+QTableWidget {
+    background-color: #062D70; 
+    color: white;
+    font-weight: normal;
+    border: none;
+    gridline-color: #062D70;
+}
+
+/* Table cell styling - add horizontal lines */
+QTableWidget::item {
+    border-bottom: 1px solid white;
+    border-right: none;
+    padding: 4px 4px;
+    font-family: 'Segoe UI';
+    font-size: 12px;          
+    font-weight: normal;      
+    text-align: center;       
+}
+
+/* Header styling */
+QHeaderView::section {
+    background-color: #062D70;
+    color: #F29D1C;
+    font-family: 'Segoe UI';
+    font-size: 16px;          
+    font-weight: bold;       
+    border: none;
+    border-bottom: 1px solid white;
+    border-top: 1px solid white;
+    padding: 4px 4px;
+    height: 24px;
+    text-align: center;       
+}
+
+/* Add horizontal line at top of the table */
+QTableWidget::item:first {
+    border-top: 1px solid white;
+}
+
+/* Adjust spacing and height */
+QTableView::item {
+    padding-top: 4px;
+    padding-bottom: 4px;
+}
+
+QPushButton#Extract_btn {
+    background-color: #F29D1C;   
+    color: #062D70;               
+    font-size: 14px;              
+    font-weight: bold;
+    border: none;                 
+    border-radius: 10px;           
+    padding: 8px 16px;             
+}
+
+QPushButton#Extract_btn:hover {
+    background-color: #E0881A;   
+    color: #062D70;
+}
+
+
+/* admin panel */
+
+QFrame#admin_panel {
+    border: none;
+    border-radius: 0;
+    background-color: #062D70;
+}
+
+QListWidget#user_list {
+    background-color: white;
+    border: none;
+    font-size: 16px;
+    padding: 5px;
+    border-radius: 5px;
+}
+
+QListWidget#user_list::item {
+    padding: 8px;
+    border-bottom: 1px solid #EAEAEA;
+}
+
+QListWidget#user_list::item:selected {
+    background-color: #E0F0FF;
+    color: black;
+}
+
+QFrame#list_container {
+    background-color: white;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+QPushButton#delete_btn {
+    background-color: #FF0000;
+    color: white;
+    font-size: 16px;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+QPushButton#delete_btn:hover {
+    background-color: #CC0000;
+}
+
+QPushButton#add_btn {
+    background-color: #00CC66;
+    color: white;
+    border-radius: 25px;
+    padding: 10px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+QPushButton#add_btn:hover {
+    background-color: #00AA55;
+}
+
+QComboBox#role_dropdown {
+    border: none;
+    border-radius: 25px;
+    padding: 12px 20px;
+    font-size: 16px;
+    background-color: #f8f4f0;
+    color: black;
+}
+
+QLabel#admin_message {
+    color: white;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+QPushButton#backbutton {
+    background-image: url("backbtn1.png");  
+    background-repeat: no-repeat;
+    background-position: center;
+    background-color: transparent;
+    border: none;
+    width: 32px;        
+    height: 32px;
+    margin: 10px;        
+    padding: 0;
+}
+
+QPushButton#backbutton:hover {
+    background-color: transparent;
+    box-shadow: 0 0 10px rgba(255, 165, 0, 0.7); 
+    border-radius: 16px;
+}
+
+
